@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: 7zip
-  version: "26.06"
+  version: "26.07"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/ip7z/7zip/archive/${{ version }}.tar.gz
-  sha256: 63bbf0ede83e4286ec8a2905ed732a12acc36dd4771984d870b054240ce761fa
+  sha256: 6e0abc1da308f547ffeb832d349de41b37c4f853e516d6fb19e7d6b5d368fa25
 
 build:
   number: 0
